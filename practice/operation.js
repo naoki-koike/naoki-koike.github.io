@@ -20,16 +20,20 @@ document.getElementById('user-input').addEventListener('keypress', function(e) {
 });
 
 // Timer
+let t=0
+function addTime(){
+	t += 1;
+	return t;
+}
 function timer(){
-	let t = 0
 	print("time", "Current Time: <span class='number'>" + t + "</span>");
 	const timerId = setInterval(() => {
-		t += 1;
+		addTime();
 		clean("time");
 		print("time", "Current Time: <span class='number'>" + t + "</span>");
 	}, 1000);
 }
-
+let nq = Number(prompt("How many questions do you want to answer?", 15));
  
 let a = Math.floor(Math.random() * 100);
 let b = Math.floor(Math.random() * 100);
@@ -46,6 +50,9 @@ function processInput(input){
 		print("count", "Questions Answered Correctly: <span class='number'> " + c + "</span>");
 	}else{
 		print("prompt", "WRONG, Try Again: ");
+	}
+	if (c==nq){
+		alert("Congrats, You Finished! Questions: " + c + ", Duration: " + t +" seconds");
 	}
 }
 
