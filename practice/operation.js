@@ -1,3 +1,5 @@
+let gameInPlay = true;
+
 // This function prints text out to the terminal
 function print(place, text) {
 	const prompt = document.getElementById(place);
@@ -19,26 +21,48 @@ document.getElementById('user-input').addEventListener('keypress', function(e) {
 	}
 });
 
+
 // Timer
-let t=0
+let timerId;
+let t=0;
 function addTime(){
 	t += 1;
 	return t;
 }
 function timer(){
-	print("time", "Current Time: <span class='number'>" + t + "</span>");
-	const timerId = setInterval(() => {
+	timerId = setInterval(() => {
 		addTime();
 		clean("time");
 		print("time", "Current Time: <span class='number'>" + t + "</span>");
 	}, 1000);
 }
+
+// Pausing
+function pauseTimer() {
+    if (gameInPlay === true) {
+        clearInterval(timerId);
+        gameInPlay = false;
+        console.log("PAUSED");
+    } else {
+        timerId = setInterval(() => {
+            addTime();
+            clean("time");
+            print("time", "Current Time: <span class='number'>" + t + "</span>");
+        }, 1000);
+        gameInPlay = true;
+    }
+}
+const time = document.getElementById("time");
+time.addEventListener("click", pauseTimer);
+
+// Variables
 let nq = Number(prompt("How many questions do you want to answer?", 15));
  
 let a = Math.floor(Math.random() * 100);
 let b = Math.floor(Math.random() * 100);
-let c = 0
+let c = 0;
 
+// Code
 function processInput(input){
 	if (Number(input) === a+b) {
 		clean("prompt");
@@ -59,6 +83,7 @@ function processInput(input){
 function problem(){
 	print("prompt", `${a} + ${b} = `);
 }
+
 timer();
-problem()
+problem();
 print("count", "Questions Answered Correctly: <span class='number'>" + c + "</span>");
