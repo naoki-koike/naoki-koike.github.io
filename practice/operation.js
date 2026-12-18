@@ -39,18 +39,23 @@ function timer(){
 
 // Pausing
 function pauseTimer() {
-    if (gameInPlay === true) {
-        clearInterval(timerId);
-        gameInPlay = false;
-        console.log("PAUSED");
-    } else {
-        timerId = setInterval(() => {
-            addTime();
-            clean("time");
-            print("time", "Current Time: <span class='number'>" + t + "</span>");
-        }, 1000);
-        gameInPlay = true;
-    }
+	if (gameInPlay === true) {
+        	clearInterval(timerId);
+        	gameInPlay = false;
+		document.getElementById("user-input").disabled = true;
+		document.getElementById("user-input").placeholder = "";
+		print("line", "TIMER PAUSED");
+	} else {
+		clean("line");
+		document.getElementById("user-input").disabled = false;
+		document.getElementById("user-input").placeholder = "Type Answer...";	
+		timerId = setInterval(() => {
+		addTime();
+            	clean("time");
+            	print("time", "Current Time: <span class='number'>" + t + "</span>");}, 1000);
+            	gameInPlay = true;
+
+	}
 }
 const time = document.getElementById("time");
 time.addEventListener("click", pauseTimer);
