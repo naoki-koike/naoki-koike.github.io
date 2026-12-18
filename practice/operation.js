@@ -76,7 +76,7 @@ function processInput(input){
 		c+=1
 		problem()
 		clean("count")
-		print("count", "Questions Answered Correctly: <span class='number'> " + c + "</span>");
+		print("count", "Questions Answered Correctly: <span class='number'> " + c + "  /  " + nq + "</span>");
 	}else{
 		print("prompt", "WRONG, Try Again: ");
 	}
@@ -91,4 +91,4 @@ function problem(){
 
 timer();
 problem();
-print("count", "Questions Answered Correctly: <span class='number'>" + c + "</span>");
+print("count", "Questions Answered Correctly: <span class='number'>" + c + "  /  " + nq + "</span>");
