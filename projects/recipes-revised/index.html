@@ -3,26 +3,59 @@
 <head>
 	<script src="../../js/validate.js"></script>
 	<link rel="icon" href="../../faviconer/favicon.ico" type="image/x-icon">
+	<link rel="stylesheet" href="../../style.css">
+	<link rel="stylesheet" href="style.css">
+	<style>main{
+	grid-area: main;
+	border: solid white 2px;
+	background: linear-gradient(156deg, #19a7e1 60%,#395fee 98%);
+	padding: 0px;
+	display: grid;
+	grid:
+	'word  word' 50px
+	'md1     md2' 1fr
+       	/1fr      1fr;
+	}
+	body{
+	font-size: 20px;
+	}</style>
 	<title>Recipes Homepage</title>
 </head>
 <body>
-	<h1>Recipes Homepage</h1>
-	<p>Welcome, and have a fun time cooking!</p>
-	<a href="1.html"><img src="../../images/beefBowl-medium.jpg"
-	alt="A beef bowl"
-	srcset="../../images/beefBowl-big.jpg 3024w,
-	../../images/beefBowl-medium.jpg 2772w,
-	../../images/beefBowl-small.jpg 2746w"
-	sizes="20vw"></a>
-	<a href="2.html"><img src="../../images/steak_dinner-medium.jpg"
-	alt="2 stewed hamburger steaks served in a dish"
-	srcset="../../images/steak_dinner-big.jpg 3024w,
-	../../images/steak_dinner-medium.jpg 2929w,
-	../../images/steak_dinner-small.jpg 2650w"
-	sizes="21vw"></a>
-	<!--I took these photos -->
-	<br>
-	<a href="1.html">link to beef bowl recipe</a>
-	<a href="2.html">link to stewed hamburger steak recipe</a>
+	<div id="grid">
+		<header>
+			<a href="index.html" id="nav-left"><img id="logo" src="../../faviconer/apple-touch-icon.png" alt="Logo" width="100"></a>
+			<div id="navigation">
+				<nav id="bar">
+					<a class="bar-element" href="../../index.html/#projects">Projects</a>
+					<a class="bar-element" href="#">My Intrests</a>
+					<a class="bar-element" href="#">The Pathway I Came</a>
+				</nav>
+			</div>
+			<div id="page-title">
+				<h1>Recipes Homepage</h1>
+			</div>
+		</header>
+		<main>
+			<p>Welcome, and have a fun time cooking!</p>
+			<br>
+			<a href="1.html">Link to beef bowl recipe</a>
+			<a href="2.html">Link to stewed hamburger steak recipe</a>
+			<a href="1.html"><img src="../../images/beefBowl-medium.jpg"
+			alt="A beef bowl"
+			srcset="../../images/beefBowl-big.jpg 3024w,
+			../../images/beefBowl-medium.jpg 2772w,
+			../../images/beefBowl-small.jpg 2746w"
+			sizes="40vw"></a>
+			<a href="2.html"><img src="../../images/steak_dinner-medium.jpg"
+			alt="2 stewed hamburger steaks served in a dish"
+			srcset="../../images/steak_dinner-big.jpg 3024w,
+			../../images/steak_dinner-medium.jpg 2929w,
+			../../images/steak_dinner-small.jpg 2650w"
+			sizes="42vw"></a>
+			<!--I took these photos -->
+		</main>
+<footer>
+</footer>
 </body>
 </html>

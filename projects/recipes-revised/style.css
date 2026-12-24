@@ -1,0 +1,42 @@
+ table, tr, th, td{
+ border: black 1px solid;
+ border-collapse: collapse;
+text-align: center;
+padding: 10px;
+}
+
+a{
+text-decoration: none;
+color: blue;
+margin-left: 10px;
+margin-right: 10px;
+}
+
+img{
+margin: 10px;
+}
+
+#grid{
+	display: grid;
+		grid:   
+	 	'header' 150px
+		'main'    1fr
+		'footer'  160px
+        	/1fr;
+}
+header{
+	grid-area: header; 
+	background-color: #13145c;
+	color: white;
+	border: solid white 2px;
+	display: grid;
+		grid:
+		'nav-left      navigation    navigation' 80px
+		'nav-left      page-title      blank'         60px
+		/1fr             4fr                 1fr;
+}
+main{
+	grid-area: main;
+	border: solid white 2px;
+	background: linear-gradient(156deg, #19a7e1 60%,#395fee 98%);
+}
