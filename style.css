@@ -1,65 +1,13 @@
 body{
-	margin: 0px;
 	font-family: "Times New Roman", Serif;
 }
-#grid{
-	display: grid;
-		grid:   
-	 	'header' 150px
-		'main'    1fr
-		'footer'  160px
-        	/1fr;
-}
-header{
-	grid-area: header; 
-	background-color: #13145c;
-	color: white;
-	border: solid white 2px;
-	display: grid;
-		grid:
-		'nav-left      navigation    navigation' 80px
-		'nav-left      page-title      blank'         60px
-		/1fr             4fr                 1fr;
-}
-#navigation{
-	grid-area: navigation;
-	display: flex;
-	justify-content: right;
-	align-items: center;
-}
-#nav-left{
-	grid-area: nav-left;
-	display: flex;
-	justify-content: center;
-	align-items: center;
-}
-#logo{
-	grid-area: logo;
-	width: 100px;
-	height: 100px;
-	border-radius: 50px;
-}
-.bar-element{
-	padding: 10px;
-	margin: 5px;
-	font-size: 30px;
-	border: solid white 1px;
-}
-#page-title{
-	grid-area: page-title;
-	display: flex;
-	justify-content: center;
-	align-items: center;
-}
+
 main{
 	grid-area: main;
 	display: grid;
 	grid:
 	'image  md     md' 1fr
        	/1fr       1fr      1fr;
-	border: solid white 2px;
-	background: linear-gradient(156deg, #19a7e1 60%,#395fee 98%);
-	padding: 20px;
 }
 #image{
 	grid-area: image;
@@ -80,33 +28,10 @@ a{
 	text-align: center;
 	color: #0000AA;
 }
-footer{
-        grid-area: footer;
-        text-align: center;
-	border: solid white 2px;
-	font-size: 20px;
-	background-color: #13135B;
-	display: flex;
-	justify-content: center;
-	color: white;
-	align-items: center;
-}
 h1,h2{
 	text-align: center;
 	overflow: hidden;
 }
-header a{
-	text-align: center;
-	text-decoration: none;
-	color: white;
-	border-radius: 20px;
-}
-footer a{
-	text-align: center;
-	text-decoration: none;
-	color: white;
-}
-
 
 
 
