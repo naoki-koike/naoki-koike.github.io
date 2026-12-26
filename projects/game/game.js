@@ -26,6 +26,7 @@ function locationA() {
 }
 
 function locationB() {
+    transfer();
     clear();
     print("\nYou are in location B!");
     print("\nWhere do you want to go next? Say one of these choices:" +
@@ -33,6 +34,7 @@ function locationB() {
     
     function processInput(input){
         if (input.toLowerCase() === "locationa") {
+	    transfer();
             locationA();
         } else {
             stayHere();

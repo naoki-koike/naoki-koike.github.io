@@ -53,10 +53,31 @@ function waitForInput(handlerFunction){
 }
 
 function waitThenCall(target){
-    setTimeout(target,2000);
+    setTimeout(target,500);
 }
 
 function stayHere(){
     print("\nsorry, I don't understand your input. I'll assume you " +
         "want to stay here");
+}
+
+let pn=0
+
+function addPoint(){
+	clear();
+	pn=(pn+1)%4
+	if (pn !== 0) {
+        	print(". ".repeat(pn).trim());
+    	}
+}
+
+function transfer(count = 0) {
+    if (count === 8) {
+	return;
+    }
+
+    waitThenCall(() => {
+        addPoint();
+        transfer(count + 1);
+    });
 }
