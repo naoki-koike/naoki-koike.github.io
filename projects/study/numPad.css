@@ -1,0 +1,24 @@
+#numPad{
+	width: 300px;
+	margin: 50px;
+	display: grid;
+	grid-template-columns: repeat(3, 100px);
+	border: 1px, solid, #00ff00;;
+}
+
+#one, #two, #three, #four, #five, #six, 
+#seven, #eight, #nine, #zero, #delete, 
+#enter{
+	padding-left: 40px;
+	padding-right: 40px;
+	padding-top: 20px;
+	padding-bottom: 20px;
+	background-color: black;
+	border: 1px, solid, #00ff00;
+}
+
+span{
+	color: #00ff00;
+	font-size: 25px;
+	font-weight: bold;
+}
