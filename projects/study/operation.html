@@ -3,11 +3,16 @@
 	<head>
 		<link rel="icon" href="../../faviconer/favicon.ico" type="image/x-icon">
 		<link rel="stylesheet" href="numPad.css">
+		<link rel="stylesheet" href="../../uni-grid.css">
+		<script src="js/validate.js"></script>
 		<title>Math Practice</title>
 		<style>
 body{
-	background-color: #1e2e3e;
 	color: #00fff0;
+}
+
+main{
+background: #1e2e3e;
 }
 
 #input-line {
@@ -63,7 +68,21 @@ body{
 
 	</head>
 	<body>
-		<h1>Math Practice</h1>
+<div id="grid">
+		<header>
+			<a href="index.html" id="nav-left"><img id="logo" src="../../faviconer/apple-touch-icon.png" alt="Logo" width="100"></a>
+			<div id="navigation">
+				<nav id="bar">
+					<a class="bar-element" href="#projects">Projects</a>
+					<a class="bar-element" href="#">My Intrests</a>
+					<a class="bar-element" href="#">The Pathway I Came</a>
+				</nav>
+			</div>
+			<div id="page-title">
+				<h1>Math Practice</h1>
+			</div>
+		</header>
+		<main>
 		<p>Click "Current Time" to Pause</p>
 			<div id="score">
 				<span id="count"></span>
@@ -113,5 +132,8 @@ body{
 		</div>
 	</div>
 	<script src="operation.js"></script>
-	</body>
+	</main>
+	<footer>
+	</footer>
+</body>
 </html>
